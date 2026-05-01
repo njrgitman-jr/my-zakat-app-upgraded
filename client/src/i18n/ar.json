@@ -1,0 +1,125 @@
+{
+  "header": {
+    "title": "نظام الفوترة الالكتروني",
+    "logout": "تسجيل الخروج"
+  },
+
+  "customerForm": {
+    "addTitle": "إضافة عميل",
+    "editTitle": "تعديل عميل",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "fields": {
+      "CustName": "اسم العميل",
+      "CustAccount": "حساب العميل",
+      "VATNo": "رقم ضريبة القيمة المضافة",
+      "CRNo": "رقم السجل التجاري",
+      "City": "المدينة",
+      "Region": "المنطقة",
+      "Street": "الشارع",
+      "PostalCode": "الرمز البريدي",
+      "BuildingNo": "رقم المبنى",
+      "AdditionNo": "الرقم الإضافي",
+      "Phone": "رقم الهاتف",
+      "ContactName": "اسم جهة الاتصال",
+      "CreatedDate": "تاريخ الإنشاء",
+      "UpdatedDate": "آخر تحديث"
+    }
+  },
+
+  "customer": {
+    "title": "العملاء",
+    "submit": "حفظ",
+    "cancel": "إلغاء",
+    "addButton": "إضافة عميل",
+    "searchPlaceholder": "بحث عن عميل..."
+  },
+
+  "invoice": {
+    "header": "الفاتورة",
+    "details": "تفاصيل الفاتورة",
+    "receiptId": "رقم الإيصال",
+    "customerName": "اسم العميل",
+    "productCode": "كود المنتج",
+    "qty": "الكمية",
+    "unitPrice": "سعر الوحدة",
+    "discount": "الخصم",
+    "lineTotal": "إجمالي السطر",
+    "action": "إجراء",
+    "remove": "حذف",
+    "addLine": "+ إضافة سطر",
+    "subtotal": "الإجمالي الفرعي",
+    "totalDiscount": "إجمالي الخصم",
+    "netTotal": "الإجمالي الصافي"
+  },
+
+  "product": {
+    "title": "المنتجات",
+    "name": "اسم المنتج",
+    "description": "الوصف",
+    "price": "السعر",
+    "submit": "حفظ",
+    "cancel": "إلغاء",
+    "addButton": "إضافة منتج",
+    "searchPlaceholder": "بحث عن منتج...",
+
+    "columns": {
+      "ProductId": "رقم المنتج",
+      "Name": "اسم المنتج",
+      "Price": "السعر",
+      "IsActive": "الحالة"
+    }
+  },
+
+  "sidebar": {
+    "customers": "العملاء",
+    "products": "المنتجات",
+    "invoices": "الفواتير"
+  },
+
+  "common": {
+    "loading": "جاري تحميل البيانات",
+    "actions": "الإجراءات",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "cancel": "إلغاء",
+    "noData": "لا توجد بيانات",
+    "confirmDelete": "تأكيد الحذف",
+    "deleteWarning": "هل أنت متأكد من الحذف؟ لا يمكن التراجع عن هذا الإجراء.",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "save": "حفظ",
+    "saving": "جاري الحفظ..."
+  },
+
+  "customerInf": {
+    "columns": {
+      "CustomerId": "رقم العميل",
+      "CustName": "الاسم",
+      "CustAccount": "الحساب",
+      "VATNo": "رقم الضريبة",
+      "CRNo": "رقم السجل",
+      "City": "المدينة",
+      "Region": "المنطقة"
+    }
+  },
+
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "digitsOnly": "حقل رقمي",
+    "max15Digits": "الحد الأقصى المسموح به هو 15 رقمًا"
+  },
+  "productForm": {
+    "addTitle": "إضافة منتج",
+    "editTitle": "تعديل منتج (رقم: {{id}})",
+    "fields": {
+      "ProductId": "رقم المنتج",
+      "Name": "اسم المنتج",
+      "Description": "الوصف",
+      "Price": "السعر",
+      "IsActive": "نشط",
+      "CreatedDate": "تاريخ الإنشاء",
+      "UpdatedDate": "آخر تحديث"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "header": {
+    "title": "e-Invoice",
+    "logout": "Logout"
+  },
+
+  "customerForm": {
+    "addTitle": "Add Customer",
+    "editTitle": "Edit Customer",
+    "save": "Save",
+    "cancel": "Cancel",
+    "fields": {
+      "CustName": "Customer Name",
+      "CustAccount": "Customer Account",
+      "VATNo": "VAT Number",
+      "CRNo": "Commercial Registration No",
+      "City": "City",
+      "Region": "Region",
+      "Street": "Street",
+      "PostalCode": "Postal Code",
+      "BuildingNo": "Building Number",
+      "AdditionNo": "Additional Number",
+      "Phone": "Phone Number",
+      "ContactName": "Contact Name",
+      "CreatedDate": "Created Date",
+      "UpdatedDate": "Last Updated"
+    }
+  },
+
+  "customer": {
+    "title": "Customers",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "addButton": "Add Customer",
+    "searchPlaceholder": "Search customers..."
+  },
+
+  "invoice": {
+    "header": "Invoice",
+    "details": "Invoice Details",
+    "receiptId": "Receipt ID",
+    "customerName": "Customer Name",
+    "productCode": "Product Code",
+    "qty": "Quantity",
+    "unitPrice": "Unit Price",
+    "discount": "Discount",
+    "lineTotal": "Line Total",
+    "action": "Action",
+    "remove": "Remove",
+    "addLine": "+ Add Line",
+    "subtotal": "Subtotal",
+    "totalDiscount": "Total Discount",
+    "netTotal": "Net Total"
+  },
+
+  "product": {
+    "title": "Products",
+    "name": "Product Name",
+    "description": "Description",
+    "price": "Price",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "addButton": "Add Product",
+    "searchPlaceholder": "Search products...",
+
+    "columns": {
+      "ProductId": "Product ID",
+      "Name": "Product Name",
+      "Price": "Price",
+      "IsActive": "Status"
+    }
+  },
+
+  "sidebar": {
+    "customers": "Customers",
+    "products": "Products",
+    "invoices": "Invoices"
+  },
+
+  "common": {
+    "loading": "Contacting server...Loading data",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "noData": "No data found",
+    "confirmDelete": "Confirm Deletion",
+    "deleteWarning": "Are you sure you want to delete this item? This action cannot be undone.",
+    "active": "Active",
+    "inactive": "Inactive",
+    "save": "Save",
+    "saving": "Saving Data.."
+  },
+
+  "customerInf": {
+    "columns": {
+      "CustomerId": "Customer ID",
+      "CustName": "Name",
+      "CustAccount": "Account",
+      "VATNo": "VAT No",
+      "CRNo": "CR No",
+      "City": "City",
+      "Region": "Region"
+    }
+  },
+
+  "validation": {
+    "required": "This field is required",
+    "digitsOnly": "Only digits allowed",
+    "max15Digits": "Maximum 15 digits allowed"
+    
+  },
+  "productForm": {
+    "addTitle": "Add Product",
+    "editTitle": "Edit Product (ID: {{id}})",
+    "fields": {
+      "ProductId": "Product ID",
+      "Name": "Product Name",
+      "Description": "Description",
+      "Price": "Price",
+      "IsActive": "Is Active",
+      "CreatedDate": "Created Date",
+      "UpdatedDate": "Last Updated"
+    }
+  }
+}
